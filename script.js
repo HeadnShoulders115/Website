@@ -25,6 +25,8 @@ login_button.addEventListener("click", (e) => {
     if (document.getElementById("form")) return
     const form = document.createElement("form")
     form.className = "form"
+    form.action="index.php"
+    form.method="post"
     form.innerHTML = `
     <input type="email" name="email" placeholder="Email" required>
     <input type="password" name="password" placeholder="Password" required minlength="6">
