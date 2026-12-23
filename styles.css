@@ -1,0 +1,256 @@
+:root {
+    --color: white;
+    --background-color: black;
+
+    --vertical-gap: 30px;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    color: var(--color);
+    background-color: var(--background-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 1440px;
+    height: 1397px;
+}
+
+body.light {
+    background-color: var(--color);
+    color: var(--background-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    width: 1240px;
+    height: 55px;
+}
+
+.header__logosname {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 17px;
+    width: 165px;
+    height: 55px;
+}
+
+.header__logosname__logo {
+    width: 55.25px;
+    height: 55px;
+    border-radius: 33px;
+}
+
+.header__logosname__logotext {
+    width: 92.77px;
+    height: 24.82px;
+    top: 15.17px;
+    left: 72.23px;
+}
+
+.header__socialmedias {
+    display: flex;
+    flex-direction: row;
+    gap: var(--vertical-gap);
+    width: 130px;
+    height: 50px;
+}
+
+.header__socialmedias__instagram {
+    width: 50px;
+    height: 50px;
+    border-radius: 40px;
+    transition: background-color 0.5s ease;
+    transition: scale 0.5s ease;
+}
+
+.header__socialmedias__instagram:hover {
+    scale: 1.05;
+}
+
+.header__socialmedias__instagram:active {
+    scale: 0.9;
+}
+
+.header__socialmedias__facebook {
+    width: 50px;
+    height: 50px;
+    border-radius: 40px;
+    transition: background-color 0.5s ease;
+    transition: scale 0.5s ease;
+}
+
+.header__socialmedias__facebook:hover {
+    scale: 1.05;
+}
+
+.header__socialmedias__facebook:active {
+    scale: 0.9;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--vertical-gap);
+    justify-content: center;
+    position: absolute;
+    top: 170px;
+    left: 180px;
+    width: 1080px;
+    height: 256px;
+}
+
+.main h1 {
+    text-align: center;
+    font-weight: 600;
+    font-size: 60px;
+    letter-spacing: 0%;
+    line-height: 100%;
+    width: 1080px;
+    height: 164px;
+}
+
+button {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width: 185px;
+    height: 62px;
+    border-radius: 30px;
+    border: 2px solid var(--color);
+    background-color: var(--background-color);
+    color: var(--color);
+    padding: 20px 40px; 
+
+    transition: background-color 0.5s ease;
+    transition: scale 0.5s ease;
+}
+
+button:hover {
+    background-color: var(--color);
+    color: var(--background-color);
+    scale: 1.05;
+}
+
+button:active {
+    background-color: var(--background-color);
+    color: var(--color);
+    scale: 0.9;
+}
+
+button.light{
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width: 185px;
+    height: 62px;
+    border-radius: 30px;
+    border: 2px solid var(--background-color);
+    background-color: var(--color);
+    color: var(--background-color);
+    padding: 20px 40px; 
+    
+    transition: background-color 0.5s ease;
+    transition: scale 0.5s ease;
+
+}
+button.light:hover{
+    background-color: var(--background-color);
+    color: var(--color);
+    scale: 1.05;
+
+}
+button.light:active {
+    background-color: var(--color);
+    color: var(--background-color);
+    scale: 0.9;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    position: absolute;
+    top: 487px;
+    left: 100px;
+    width: 1240px;
+    height: 550px;
+}
+
+.gallery img {
+    width: 400px;
+    height: 550px;
+    object-fit: cover;
+    transition: scale 0.5s ease;
+}
+
+.gallery img:hover{
+    scale: 1.05;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    position: absolute;
+    top: 1121.87px;
+    left: 205px;
+    width: 1030px;
+    height: 180px;
+}
+
+.footer p{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    letter-spacing: 0%;
+    line-height: 100%; 
+    width: 1030px;  
+    height: 88px;
+}
+
+.form {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid var(--color);
+    padding: 20px;
+    inset: 0;
+    background:rgba(0, 0, 0, 0.5);
+}
+.form input {
+    align-self: center;
+    background-color: var(--background-color);
+    color: var(--color);
+    width: 300px;
+    height: 40px;
+    border: 1px solid var(--color);
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 12pt;
+    font-weight: 600;
+    letter-spacing: 1pt;
+    transition: scale 0.5s ease;
+}
+.form input:hover {
+    scale: 1.05;
+}
